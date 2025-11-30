@@ -1,0 +1,24 @@
+<p>Dentist Form</p>
+<form [formGroup]="dentistForm" (ngSubmit)="submit()">
+  <input formControlName="firstName" placeholder="First Name">
+  <input formControlName="lastName" placeholder="Last Name">
+  <input formControlName="email" placeholder="Email" type="email">
+  <input formControlName="phone" placeholder="Phone">
+  <input formControlName="address" placeholder="Address">
+  <input formControlName="licenseNumber" placeholder="License Number">
+  <select formControlName="specialization">
+    <option value="">Select Specialization</option>
+    <option value="GENERAL_DENTISTRY">GENERAL_DENTISTRY</option>
+    <option value="ORTHODONTICS">ORTHODONTICS</option>
+    <option value="PERIODONTICS">PERIODONTICS</option>
+    <option value="ENDODONTICS">ENDODONTICS</option>
+    <option value="PROSTHODONTICS">PROSTHODONTICS</option>
+    <option value="ORAL_SURGERY">ORAL_SURGERY</option>
+    <option value="PEDIATRIC_DENTISTRY">PEDIATRIC_DENTISTRY</option>
+  </select>
+  <input formControlName="hourlyRate" placeholder="Hourly Rate">
+  <input formControlName="officeHours" placeholder="Office Hours">
+
+  <button (click)="cancel()" type="button">Cancel</button>
+  <button type="submit">Save</button>
+</form>

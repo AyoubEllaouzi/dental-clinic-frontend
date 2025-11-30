@@ -1,0 +1,38 @@
+<p>{{ totalOfDentists }} Dentists</p>
+
+<table border="">
+ <thead>
+  <tr>
+    <th>firstName</th>
+    <th>lastName</th>
+    <th>Email</th>
+    <th>Phone</th>
+    <th>Address</th>
+    <th>License Number</th>
+    <th>Specialization</th>
+    <th>Hourly Rate</th>
+    <th>Office Hours</th>
+    <th>Action</th>
+  </tr>
+ </thead>
+
+  <tbody>
+    @for (dentist of dentists; track dentist) {
+      <tr>
+        <td>{{ dentist.firstName }}</td>
+        <td>{{ dentist.lastName }}</td>
+        <td>{{ dentist.email }}</td>
+        <td>{{ dentist.phone }}</td>
+        <td>{{ dentist.address }}</td>
+        <td>{{ dentist.licenseNumber }}</td>
+        <td>{{ dentist.specialization }}</td>
+        <td>{{ dentist.hourlyRate }}</td>
+        <td>{{ dentist.officeHours }}</td>
+
+        <button (click)="deleteDentist(dentist.id)">Delete</button>
+        <button (click)="updateDentist(dentist.id)">Update</button>
+      </tr>
+    }
+
+  </tbody>
+</table>

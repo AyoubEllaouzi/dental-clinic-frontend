@@ -1,0 +1,22 @@
+<p>Patient Form</p>
+
+<form [formGroup]="patientForm" (ngSubmit)="submit()">
+  <input formControlName="firstName" type="text" placeholder="First Name">
+  <input formControlName="lastName" type="text" placeholder="Last Name">
+  <input formControlName="email" type="email" placeholder="Email">
+  <input formControlName="phone" type="text" placeholder="Phone">
+  <input formControlName="address" type="text" placeholder="Address">
+  <input formControlName="dateOfBirth" type="datetime-local" placeholder="Date Of Birth">
+  <input formControlName="socialSecurityNumber" type="text" placeholder="Social Security Number">
+  <select formControlName="gender">
+    <option value="">Select Gendre</option>
+    <option value="MALE">MALE</option>
+    <option value="FEMALE">FEMALE</option>
+  </select>
+  <input formControlName="emergencyContact" type="text" placeholder="Emergency Contact">
+  <input formControlName="emergencyPhone" type="text" placeholder="Emergency Phone">
+
+  <button (click)="cancel()" type="button">Cancel</button>
+  <button type="submit">Save</button>
+</form>
+
